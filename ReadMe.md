@@ -10,9 +10,9 @@
 
 ## 🐍 Contribution Snake
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-contribution-grid-snake.vercel.app/api?username=VanshChitransh&color_snake=%2300FF00&color_dots=%23285028,%233c7c3c,%234eb94e,%2366ff66,%2334a534" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-contribution-grid-snake.vercel.app/api?username=VanshChitransh&color_snake=%2300CC00&color_dots=%23d1f2d1,%23a2e0a2,%2375d175,%2346c146,%231f761f" />
-  <img alt="Vansh's yearly contribution snake" src="https://github-contribution-grid-snake.vercel.app/api?username=VanshChitransh&color_snake=%2300FF00&color_dots=%23285028,%233c7c3c,%234eb94e,%2366ff66,%2334a534" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VanshChitransh/VanshChitransh/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VanshChitransh/VanshChitransh/output/snake-light.svg" />
+  <img alt="Vansh's yearly contribution snake" src="https://raw.githubusercontent.com/VanshChitransh/VanshChitransh/output/snake-light.svg" />
 </picture>
 
 ## 👀 Profile Views
