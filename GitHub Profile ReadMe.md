@@ -15,6 +15,11 @@
   <img alt="Vansh's yearly contribution snake" src="https://github-contribution-grid-snake.vercel.app/api?username=VanshChitransh&color_snake=%2300FF00&color_dots=%23285028,%233c7c3c,%234eb94e,%2366ff66,%2334a534" />
 </picture>
 
+## 👀 Profile Views
+<div align="center">
+  <img src="https://count.getloli.com/@:VanshChitransh?theme=booru-jaypee&padding=7&scale=1&align=top&pixelated=1&darkmode=auto" alt="profile views counter" />
+</div>
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=VanshChitransh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=VanshChitransh&theme=dark&hide_border=false)<br/>
@@ -30,6 +35,4 @@
 ![](https://github-contributor-stats.vercel.app/api?username=VanshChitransh&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=VanshChitransh&icon=0&color=0)](https://visitcount.itsvg.in)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
