@@ -5,7 +5,7 @@
  * Outputs light and dark theme SVGs based on the user's past year of contributions.
  */
 
-import { mkdir, writeFile } from "node:fs/promises";
+const { mkdir, writeFile } = require("node:fs/promises");
 
 const username = process.env.GITHUB_USERNAME || "VanshChitransh";
 const outDir = process.env.OUTPUT_DIR || "dist";
@@ -154,17 +154,19 @@ function buildSvg({
       </animateMotion>
     </g>`;
 
+  const cellsSvg = cells
+    .map((cell) => {
+      const paletteIndex = Math.max(0, Math.min(4, cell.level));
+      return `    <rect x="${cell.x}" y="${cell.y}" width="${cell.width}" height="${cell.height}" rx="2" ry="2" fill="${palette[paletteIndex]}" />`;
+    })
+    .join("\n");
+
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${username}'s contribution drive animation">
   <title>${username}'s contributions with a cruising car</title>
   <rect width="100%" height="100%" fill="${background}" />
   <g id="calendar">
-${cells
-  .map(
-    (cell) =>
-      `    <rect x="${cell.x}" y="${cell.y}" width="${cell.width}" height="${cell.height}" rx="2" ry="2" fill="${palette[Math.max(0, Math.min(4, cell.level))]}" />`
-  )
-  .join("\n")}
+${cellsSvg}
   </g>
   <path id="drivePath" d="${pathD}" fill="none" stroke="none" />
 ${carSvg}
