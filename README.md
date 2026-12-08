@@ -16,7 +16,7 @@ I build full stack products and put them live.
 * Built a daily AI summary pipeline on the NestJS backend: a nightly cron, background workers that write the summary, a TypeORM migration, and a GraphQL subscription that pushes it to the app without a refresh.
 * Fixed the AI assistant's context: the business's own replies were never saved to the memory layer, so the AI only saw what customers said. Made context memory first, with recent messages as a fallback.
 
-**Evolving Bytes** · Founding Developer Intern · Sep to Dec 2025
+**Evolving Bytes** · Founding Developer Intern · Aug to Dec 2025
 * Built [ConsultaBid](https://consultabid.com) from scratch to production. It turns a home inspection PDF into an itemised repair estimate using a two stage Gemini pipeline.
 
 **SuperDev Fellowship** · Fellow · Mar to Jun 2026
