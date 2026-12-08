@@ -1,33 +1,47 @@
-# 💫 About Me:
-- 🔭 I’m currently working on [Shadowswap](https://shadowswap.fun)<br><br>- 🌱 I’m currently Reading **https://people.freebsd.org/~lstewart/articles/cpumemory.pdf**<br><br>- 👯 I’m looking to collaborate on **Solana based projects**<br><br>- 🤝 I’m looking for help with **Smart contract and frontend**<br><br>- 📫 How to reach me **vanshoncode@gmail.com**<br><br>- ⚡ Fun fact **I am a video Editor**
+## Hi, I'm Vansh
 
+I study Computer Science at Scaler School of Technology and Data Science at IIT Madras (both 2024 to 2028).
+I build full stack products and put them live. Most of what is below has a working link you can open.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Vansh_Chitransh) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Vansh_Twts) 
+I'm looking for a software engineering internship.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat&logo=graphql&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=flat&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat&logo=windows-terminal&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=flat&logo=solidity&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=flat&logo=digitalOcean&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=flat&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=flat&logo=chart.js&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=flat&logo=chakraui&logoColor=white) ![Deno JS](https://img.shields.io/badge/deno%20js-000000?style=flat&logo=deno&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=flat&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat&logo=socket.io&badgeColor=010101) ![Three js](https://img.shields.io/badge/threejs-black?style=flat&logo=three.js&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=flat&logo=web3.js&logoColor=white) ![Badge Name](https://img.shields.io/badge/tRPC-%232596BE.svg?style=flat&logo=tRPC&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat&logo=Prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat&logo=redis&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=flat&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=flat&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
+📫 vanshchitransh32@gmail.com · 🌐 [vanshverse.vercel.app](https://vanshverse.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vansh-chitransh) · [X](https://x.com/vanshverse)
 
+### Work
 
+**Wabby.ai** · Founding Software Engineering Intern · Jan to Apr 2026
+* Built and shipped the production marketing site, mobile first, from Figma designs.
+* Built a reusable, data driven component system and improved load speed.
+* Merged 51 pull requests across the web app: onboarding and login flows, chat actions, cursor based pagination, a message queue, appointments and an AI FAQ page.
 
-## 👀 Profile Views
-<div align="center">
-  <img src="https://count.getloli.com/@:VanshChitransh?theme=booru-jaypee&padding=7&scale=1&align=top&pixelated=1&darkmode=auto" alt="profile views counter" />
-</div>
+**Evolving Bytes** · Founding Developer Intern · Sep to Dec 2025
+* Built [ConsultaBid](https://consultabid.com) from scratch to production. It turns a home inspection PDF into an itemised repair estimate using a two stage Gemini pipeline.
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=VanshChitransh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=VanshChitransh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=VanshChitransh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**SuperDev Fellowship** · Fellow · Mar to Jun 2026
+* Studied Solana internals: accounts, PDAs, CPI, and how a transaction moves through the validator.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=VanshChitransh&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+### Projects
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+| Project | What it does | Built with |
+|---|---|---|
+| [**Prometheus**](https://github.com/VanshChitransh/Prometheus) · [live](https://prometheus-arkiv.vercel.app) | Watches data stored on Arkiv and warns you before it expires. Telegram bot, web app and an npm SDK. Two workers fail over without locks or a shared database. | TypeScript, Node.js, React, SQLite |
+| [**Tarani**](https://github.com/VanshChitransh/Tarani) · [live](https://tarani.io) | Checks if a Solana Token-2022 mint will work on Jupiter, Raydium, Orca, Phantom and Solflare, by simulating real transfers on a forked validator. | TypeScript, Next.js, Solana |
+| [**MARGIN**](https://github.com/VanshChitransh/playmargin) · [play](https://playmargin.fun) | Multiplayer agar.io where your size is a loan. Owe too much and you get eaten. Settles on a NEAR contract written in Rust. | Colyseus, PixiJS, Rust, NEAR |
+| [**Money Desk**](https://github.com/VanshChitransh/money-desk) · [live](https://money-desk-ai.vercel.app) | A team of AI agents that runs WhatsApp sales and payments for live selling shops. Plain code checks every rupee. | TypeScript, Mozaik |
+| [**Pramaan**](https://github.com/VanshChitransh/pramaan) · [live](https://usepramaan.vercel.app) | Checks a construction submittal against the spec and cites the quote and page for every answer. Also an MCP server. | TypeScript, LLMs |
+| [**AeroIndx**](https://github.com/VanshChitransh/AeroIndx) · [live](https://aeroindx.vercel.app) | Air pollution and weather forecasting for Delhi NCR on a 3D globe. Built for Smart India Hackathon 2026. | TypeScript |
+| [**StockPilot**](https://github.com/VanshChitransh/stockpilot-devops-capstone) | An inventory app shipped through a full DevOps pipeline: Docker, GitHub Actions, Trivy, Terraform on AWS EKS, Helm. | FastAPI, React, Kubernetes |
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=VanshChitransh&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### Open source
 
----
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+* [neomjs/neo](https://github.com/neomjs/neo/pulls?q=is%3Apr+author%3AVanshChitransh+is%3Amerged): 3 merged PRs (timeline resize fix, grid tree toggle fix, tooltip tests)
+* [elmohq/elmo](https://github.com/elmohq/elmo/pull/1246): 1 merged PR
+* Reported an SDK billing bug to [Arkiv](https://github.com/Arkiv-Network/reported-issues/issues/18)
+
+### Tools I use
+
+* **Languages:** TypeScript, JavaScript, Python, Rust, SQL
+* **Web:** React, Next.js, Node.js, Express, FastAPI
+* **Data:** PostgreSQL, MongoDB, Redis, SQLite
+* **Web3:** Solana, Token-2022, NEAR
+* **Infra:** Docker, Kubernetes, Terraform, GitHub Actions, Vercel
