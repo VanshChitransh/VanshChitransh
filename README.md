@@ -17,7 +17,8 @@ I build full stack products and put them live.
 * Fixed the AI assistant's context: the business's own replies were never saved to the memory layer, so the AI only saw what customers said. Made context memory first, with recent messages as a fallback.
 
 **Evolving Bytes** · Founding Developer Intern · Aug to Dec 2025
-* Built [ConsultaBid](https://consultabid.com) from scratch to production. It turns a home inspection PDF into an itemised repair estimate using a two stage Gemini pipeline.
+* Built [ConsultaBid](https://consultabid.com) from scratch to production (React, Node.js, Express, PostgreSQL, Python). It turns a 30+ page home inspection PDF into an itemised repair estimate in minutes: OCR reads the report, then an LLM turns every defect into structured data (category, severity, location).
+* Built a rule-based Python pricing engine on a category × severity matrix, so the AI never sets a price. The same report always gets the same total, and every line item can be traced back to the rule behind it.
 
 **SuperDev Fellowship** · Fellow · Mar to Jun 2026
 * Studied Solana internals: accounts, PDAs, CPI, and how a transaction moves through the validator.
