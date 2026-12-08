@@ -3,7 +3,7 @@
 I study Computer Science at Scaler School of Technology and Data Science at IIT Madras (both 2024 to 2028).
 I build full stack products and put them live. Most of what is below has a working link you can open.
 
-**Building something that deserves great engineers? Hit me up.**
+**Building something that deserves a cool engineer? Hit me up.**
 
 📫 vanshchitransh32@gmail.com · 🌐 [vanshverse.vercel.app](https://vanshverse.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vansh-chitransh) · [X](https://x.com/vanshverse)
 
@@ -36,8 +36,8 @@ I build full stack products and put them live. Most of what is below has a worki
 
 ### Open source
 
-* [neomjs/neo](https://github.com/neomjs/neo/pulls?q=is%3Apr+author%3AVanshChitransh+is%3Amerged): 3 merged PRs (timeline resize fix, grid tree toggle fix, tooltip tests)
-* [elmohq/elmo](https://github.com/elmohq/elmo/pull/1246): 1 merged PR
+* [neomjs/neo](https://github.com/neomjs/neo/pulls?q=is%3Apr+author%3AVanshChitransh+is%3Amerged): fixed timeline items jumping rows on edge resize, fixed the tree toggle position in the grid, and made flaky tooltip tests reliable.
+* [elmohq/elmo](https://github.com/elmohq/elmo/pull/1246): made headings, tabs and buttons consistent across the organization settings pages.
 * Reported an SDK billing bug to [Arkiv](https://github.com/Arkiv-Network/reported-issues/issues/18)
 
 ### Tools I use
