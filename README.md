@@ -3,7 +3,7 @@
 I study Computer Science at Scaler School of Technology and Data Science at IIT Madras (both 2024 to 2028).
 I build full stack products and put them live. Most of what is below has a working link you can open.
 
-I'm looking for a software engineering internship.
+**Building something that deserves great engineers? Hit me up.**
 
 📫 vanshchitransh32@gmail.com · 🌐 [vanshverse.vercel.app](https://vanshverse.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vansh-chitransh) · [X](https://x.com/vanshverse)
 
